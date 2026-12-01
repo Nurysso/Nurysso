@@ -1,0 +1,134 @@
+<svg width="860" height="554" viewBox="0 0 860 554" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats: 0 day current streak, 185 stars, 2,075 contributions">
+<title>Nurysso on GitHub</title>
+<style>:root{--panel:#ffffff;--line:#dfe4ee;--ink:#1a2130;--mute:#677189;--ember:#d97706;--dim:#aab4c9;--track:#e9edf4}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;fill:var(--ink)}
+.panel{fill:var(--panel);stroke:var(--line);stroke-width:1}
+.rule{stroke:var(--line);stroke-width:1}
+.name{font-size:19px;font-weight:650}
+.h{font-size:13px;font-weight:600}
+.sm{font-size:12px}
+.xs{font-size:10.5px}
+.mute{fill:var(--mute)}
+.num{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:700;font-variant-numeric:lining-nums tabular-nums}
+.hero{font-size:62px;fill:var(--ember)}
+.val{font-size:34px}
+.unit{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:15px;font-weight:500;fill:var(--mute)}
+.track{fill:var(--track)}
+.seg{stroke:var(--panel);stroke-width:2}
+.b-streak{fill:var(--ember)}
+.b-dim{fill:var(--dim)}
+.tick{fill:var(--track)}
+.ring{fill:none;stroke:var(--ember);stroke-width:1.6}
+.span{stroke:var(--ember);stroke-width:3;stroke-linecap:round}
+.grid{stroke:var(--line);stroke-width:1;stroke-dasharray:3 4}
+.axis{stroke:var(--line);stroke-width:1}
+@media (prefers-reduced-motion: no-preference){
+  .bar{transform-box:fill-box;transform-origin:50% 100%;
+       animation:rise 700ms cubic-bezier(.2,.8,.2,1) both}
+  @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+}
+</style>
+<rect class="panel" x="1" y="1" width="858" height="552" rx="16"/>
+<text class="name" x="30" y="40">Nurysso on GitHub</text><text class="mute sm" x="830" y="40" text-anchor="end">Updated Dec 1, 2026</text>
+<line class="rule" x1="30" y1="58" x2="830" y2="58"/>
+<text class="mute sm" x="30" y="92">Current streak</text>
+<text class="num hero" x="30" y="150">0<tspan class="unit" dx="8">days</tspan></text>
+<text class="sm" x="30" y="176">Last active Nov 28</text>
+<text class="mute xs" x="30" y="193">One day off keeps it going. Two in a row ends it.</text>
+<line class="rule" x1="350" y1="84" x2="350" y2="188"/>
+<text class="mute sm" x="380" y="92">Longest streak</text>
+<text class="num val" x="380" y="138">103<tspan class="unit" dx="6">days</tspan></text>
+<text class="mute xs" x="380" y="162">Aug 18 to Nov 28</text>
+<text class="mute sm" x="540" y="92">Stars earned</text>
+<text class="num val" x="540" y="138">185</text>
+<text class="mute xs" x="540" y="162">across 18 repositories</text>
+<text class="mute sm" x="700" y="92">Contributions</text>
+<text class="num val" x="700" y="138">2,075</text>
+<text class="mute xs" x="700" y="162">all time</text>
+<line class="rule" x1="30" y1="214" x2="830" y2="214"/>
+<text class="h" x="30" y="246">Languages by commits</text>
+<clipPath id="lang-clip"><rect x="30" y="266" width="800" height="8" rx="4.0"/></clipPath>
+<rect class="track" x="30" y="266" width="800" height="8" rx="4.0"/>
+<g clip-path="url(#lang-clip)">
+<rect class="seg" x="30.0" y="266" width="192.3" height="8" fill="#00ADD8"/>
+<rect class="seg" x="222.3" y="266" width="167.7" height="8" fill="#dea584"/>
+<rect class="seg" x="390.0" y="266" width="109.1" height="8" fill="#3572A5"/>
+<rect class="seg" x="499.1" y="266" width="108.8" height="8" fill="#3178c6"/>
+<rect class="seg" x="607.9" y="266" width="44.3" height="8" fill="#e34c26"/>
+<rect class="seg" x="652.2" y="266" width="41.2" height="8" fill="#89e051"/>
+<rect class="seg" x="693.5" y="266" width="33.3" height="8" fill="#6e7681"/>
+<rect class="seg" x="726.8" y="266" width="31.6" height="8" fill="#8b949e"/>
+</g>
+<circle cx="34.5" cy="306" r="4.5" fill="#00ADD8"/>
+<text class="sm" x="46.0" y="310">Go</text>
+<text class="mute sm" x="210.0" y="310" text-anchor="end">24.0%</text>
+<circle cx="234.5" cy="306" r="4.5" fill="#dea584"/>
+<text class="sm" x="246.0" y="310">Rust</text>
+<text class="mute sm" x="410.0" y="310" text-anchor="end">21.0%</text>
+<circle cx="434.5" cy="306" r="4.5" fill="#3572A5"/>
+<text class="sm" x="446.0" y="310">Python</text>
+<text class="mute sm" x="610.0" y="310" text-anchor="end">13.6%</text>
+<circle cx="634.5" cy="306" r="4.5" fill="#3178c6"/>
+<text class="sm" x="646.0" y="310">TypeScript</text>
+<text class="mute sm" x="810.0" y="310" text-anchor="end">13.6%</text>
+<circle cx="34.5" cy="330" r="4.5" fill="#e34c26"/>
+<text class="sm" x="46.0" y="334">HTML</text>
+<text class="mute sm" x="210.0" y="334" text-anchor="end">5.5%</text>
+<circle cx="234.5" cy="330" r="4.5" fill="#89e051"/>
+<text class="sm" x="246.0" y="334">Shell</text>
+<text class="mute sm" x="410.0" y="334" text-anchor="end">5.2%</text>
+<circle cx="434.5" cy="330" r="4.5" fill="#6e7681"/>
+<text class="sm" x="446.0" y="334">C</text>
+<text class="mute sm" x="610.0" y="334" text-anchor="end">4.2%</text>
+<circle cx="634.5" cy="330" r="4.5" fill="#8b949e"/>
+<text class="sm" x="646.0" y="334">QML</text>
+<text class="mute sm" x="810.0" y="334" text-anchor="end">4.0%</text>
+<line class="rule" x1="30" y1="354" x2="830" y2="354"/>
+<text class="h" x="30" y="386">Last 30 days</text>
+<text class="mute sm" x="706.0" y="386">Day off, streak kept</text>
+<circle class="ring" cx="696.5" cy="382" r="4"/>
+<text class="mute sm" x="610.0" y="386">Other days</text>
+<rect class="b-dim" x="596.0" y="377" width="9" height="9" rx="2"/>
+<text class="mute sm" x="520.2" y="386">In streak</text>
+<rect class="b-streak" x="506.2" y="377" width="9" height="9" rx="2"/>
+<line class="grid" x1="58" y1="420" x2="830" y2="420"/>
+<text class="mute xs" x="50" y="424" text-anchor="end">20</text>
+<line class="axis" x1="58" y1="504" x2="830" y2="504"/>
+<rect class="bar b-dim" style="animation-delay:0ms" x="63.9" y="420.0" width="14.0" height="84.0" rx="3"><title>Nov 2: 20 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:22ms" x="89.6" y="462.0" width="14.0" height="42.0" rx="3"><title>Nov 3: 10 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:44ms" x="115.3" y="483.0" width="14.0" height="21.0" rx="3"><title>Nov 4: 5 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:66ms" x="141.1" y="474.6" width="14.0" height="29.4" rx="3"><title>Nov 5: 7 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:88ms" x="166.8" y="499.8" width="14.0" height="4.2" rx="3"><title>Nov 6: 1 contribution</title></rect>
+<rect class="bar b-dim" style="animation-delay:110ms" x="192.5" y="491.4" width="14.0" height="12.6" rx="3"><title>Nov 7: 3 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:132ms" x="218.3" y="491.4" width="14.0" height="12.6" rx="3"><title>Nov 8: 3 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:154ms" x="244.0" y="483.0" width="14.0" height="21.0" rx="3"><title>Nov 9: 5 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:176ms" x="269.7" y="483.0" width="14.0" height="21.0" rx="3"><title>Nov 10: 5 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:198ms" x="295.5" y="483.0" width="14.0" height="21.0" rx="3"><title>Nov 11: 5 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:220ms" x="321.2" y="483.0" width="14.0" height="21.0" rx="3"><title>Nov 12: 5 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:242ms" x="346.9" y="499.8" width="14.0" height="4.2" rx="3"><title>Nov 13: 1 contribution</title></rect>
+<rect class="bar b-dim" style="animation-delay:264ms" x="372.7" y="495.6" width="14.0" height="8.4" rx="3"><title>Nov 14: 2 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:286ms" x="398.4" y="462.0" width="14.0" height="42.0" rx="3"><title>Nov 15: 10 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:308ms" x="424.1" y="474.6" width="14.0" height="29.4" rx="3"><title>Nov 16: 7 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:330ms" x="449.9" y="449.4" width="14.0" height="54.6" rx="3"><title>Nov 17: 13 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:352ms" x="475.6" y="499.8" width="14.0" height="4.2" rx="3"><title>Nov 18: 1 contribution</title></rect>
+<rect class="bar b-dim" style="animation-delay:374ms" x="501.3" y="491.4" width="14.0" height="12.6" rx="3"><title>Nov 19: 3 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:396ms" x="527.1" y="478.8" width="14.0" height="25.2" rx="3"><title>Nov 20: 6 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:418ms" x="552.8" y="499.8" width="14.0" height="4.2" rx="3"><title>Nov 21: 1 contribution</title></rect>
+<rect class="bar b-dim" style="animation-delay:440ms" x="578.5" y="466.2" width="14.0" height="37.8" rx="3"><title>Nov 22: 9 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:462ms" x="604.3" y="466.2" width="14.0" height="37.8" rx="3"><title>Nov 23: 9 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:484ms" x="630.0" y="441.0" width="14.0" height="63.0" rx="3"><title>Nov 24: 15 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:506ms" x="655.7" y="495.6" width="14.0" height="8.4" rx="3"><title>Nov 25: 2 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:528ms" x="681.5" y="487.2" width="14.0" height="16.8" rx="3"><title>Nov 26: 4 contributions</title></rect>
+<rect class="bar b-dim" style="animation-delay:550ms" x="707.2" y="499.8" width="14.0" height="4.2" rx="3"><title>Nov 27: 1 contribution</title></rect>
+<rect class="bar b-dim" style="animation-delay:572ms" x="732.9" y="499.8" width="14.0" height="4.2" rx="3"><title>Nov 28: 1 contribution</title></rect>
+<rect class="tick" x="758.7" y="502" width="14.0" height="2" rx="1"/>
+<rect class="tick" x="784.4" y="502" width="14.0" height="2" rx="1"/>
+<rect class="tick" x="810.1" y="502" width="14.0" height="2" rx="1"/>
+<text class="mute xs" x="70.9" y="534" text-anchor="middle">Nov 2</text>
+<text class="mute xs" x="199.5" y="534" text-anchor="middle">Nov 7</text>
+<text class="mute xs" x="328.2" y="534" text-anchor="middle">Nov 12</text>
+<text class="mute xs" x="456.9" y="534" text-anchor="middle">Nov 17</text>
+<text class="mute xs" x="585.5" y="534" text-anchor="middle">Nov 22</text>
+<text class="mute xs" x="714.2" y="534" text-anchor="middle">Nov 27</text>
+<text class="mute xs" x="817.1" y="534" text-anchor="middle">Dec 1</text>
+</svg>
