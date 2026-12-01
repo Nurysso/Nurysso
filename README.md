@@ -139,7 +139,7 @@ If your codebase is **large, messy, old, fast-moving, or all four** — that's u
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/nurysso/nurysso/main/.github/stats/generated/github-stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nurysso/nurysso/main/.github/stats/generated/github-stats-light.svg">
-  <img alt="GitHub stats" src="https://raw.githubusercontent.com/nurysso/nurysso/main/.github/stats/generated/github-stats-dark.svg">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/nurysso/nurysso/main/generated/github-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nurysso/nurysso/main/generated/github-stats-light.svg">
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/nurysso/nurysso/main/generated/github-stats-dark.svg">
 </picture>
